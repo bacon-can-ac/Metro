@@ -1,0 +1,54 @@
+UpdateCTestConfiguration  from :D:/school_work/编程技能实践/Metro/build/DartConfiguration.tcl
+Test project D:/school_work/编程技能实践/Metro/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: Core
+
+1: Test command: D:\school_work\编程技能实践\Metro\build\Release\MetroTests.exe
+1: Working Directory: D:/school_work/编程技能实践/Metro/build
+1: Test timeout computed to be: 10000000
+1: PASS: sample, edits, shared tracks, stats, limits, 30 small networks x 36 pairs x 3 objectives x 2 engines. 44657 checks.
+1/3 Test #1: Core .............................   Passed    0.03 sec
+test 2
+    Start 2: Menu
+
+2: Test command: D:\vside\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe "-DAPP=D:/school_work/编程技能实践/Metro/build/Release/Metro.exe" "-P" "D:/school_work/编程技能实践/Metro/tests/menu.cmake"
+2: Working Directory: D:/school_work/编程技能实践/Metro/build
+2: Test timeout computed to be: 10000000
+2: -- PASS: Chinese input, nine functions, algorithm switch and invalid edit rollback
+2/3 Test #2: Menu .............................   Passed    0.09 sec
+test 3
+    Start 3: Benchmark
+
+3: Test command: D:\school_work\编程技能实践\Metro\build\Release\Metro.exe "--benchmark"
+3: Working Directory: D:/school_work/编程技能实践/Metro/build
+3: Test timeout computed to be: 10000000
+3: 
+3:   最短路实验   /   每档 30 对起终点，固定种子 567065
+3:   E 按有向边计。两种算法共用图和查询，交替先后，每次均核对结果。
+3:     V     E   算法    总耗时ms     选点比较  尝试松弛  成功松弛   工作字节
+3:   200   500   朴素       1.721       418678      4440      3939       5025
+3:   200   500   堆版       0.626        19936      4440      3939       6537
+3:  1000  2500   朴素      25.202      9122765     19148     17270      25025
+3:  1000  2500   堆版       3.974       117775     19148     17270      32609
+3:  2000  5000   朴素      87.687     37927272     40905     36718      50025
+3:  2000  5000   堆版       7.936       286146     40905     36718      61401
+3:   全部查询一致。工作字节估算单次查询主要数组与堆的最大容量，非进程内存。
+3:   测试仅计搜索和路径还原。建议使用 Release 版本。
+3: 
+3:   折算实验（独立样例 A → D，每次换乘计 3 分钟）
+3:   直达 10 分钟，最快 6 分钟。折算后选择
+3:   运行 6 分钟  ·  换乘 1 次  ·  2 个区间
+3:   [1]A ─ 2号线 2分 → [3]C
+3:   在 C 换乘 ─ 3号线 4分 → [4]D
+3:   折算值 9 分钟。折算后仍可能选择换乘，严格最少换乘须优先比较次数。
+3/3 Test #3: Benchmark ........................   Passed    0.15 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =   0.29 sec

@@ -1,0 +1,6 @@
+/build*/
+/out/
+/.vs/
+*.user
+metro-save.txt
+metro-save.tmp
